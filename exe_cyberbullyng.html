@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Projeto Conexão Segura - Prevenção ao Cyberbullying
+</title>
+
+<style>
+
+:root {
+    --primary-color:#2c3e50;
+    --secondary-color:#2575fc;
+    --bg-color:#f8f9fa;
+    --text-color:#333;
+    --card-bg:#ffffff;
+    --warning-color:#e74c3c;
+    --success-color:#27ae60;
+}
+
+
+* {
+    box-sizing:border-box;
+}
+
+
+body {
+
+    font-family:'Segoe UI',
+    Tahoma,
+    Geneva,
+    Verdana,
+    sans-serif;
+
+    line-height:1.6;
+    color:var(--text-color);
+    background-color:var(--bg-color);
+
+    margin:0;
+    padding:0;
+
+}
+
+
+/* CABEÇALHO */
+
+header {
+
+    background:
+    linear-gradient(
+        135deg,
+        #6a11cb 0%,
+        #2575fc 100%
+    );
+
+    color:white;
+
+    text-align:center;
+
+    padding:3rem 1rem;
+
+}
+
+
+header h1 {
+
+    margin:0 0 15px;
+
+    font-size:2.4rem;
+
+}
+
+
+header p {
+
+    font-size:1.1rem;
+
+    margin:8px auto;
+
+    max-width:800px;
+
+}
+
+
+
+/* MENU */
+
+nav {
+
+    background-color:var(--primary-color);
+
+    padding:1rem;
+
+    text-align:center;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+}
+
+
+nav a {
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:0 12px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+
+}
+
+
+nav a:hover {
+
+    color:#6a11cb;
+
+}
+
+
+
+/* CONTAINER */
+
+.container {
+
+    max-width:1100px;
+
+    margin:2rem auto;
+
+    padding:0 20px;
+
+}
+
+
+
+/* SEÇÕES */
+
+section {
+
+    background:white;
+
+    padding:2rem;
+
+    margin-bottom:2rem;
+
+    border-radius:10px;
+
+    box-shadow:
+    0 4px 8px rgba(0,0,0,0.08);
+
+}
+
+
+h2 {
+
+    color:var(--primary-color);
+
+    border-bottom:
+
+    3px solid var(--secondary-color);
+
+    padding-bottom:10px;
+
+}
+
+
+
+/* CARDS */
+
+
+.grid-cards {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:20px;
+
+    margin-top:20px;
+
+}
+
+
+
+.card {
+
+    background:#f1f3f5;
+
+    padding:20px;
+
+    border-left:
+
+    5px solid var(--secondary-color);
+
+    border-radius:6px;
+
+}
+
+
+
+.card-alert {
+
+    border-left-color:
+    var(--warning-color);
+
+}
+
+
+
+/* ALERTA */
+
+
+.alert-box {
+
+    background:#fde8e8;
+
+    border:
+
+    1px solid var(--warning-color);
+
+    color:#922b21;
+
+    padding:15px;
+
+    border-radius:8px;
+
+}
+
+
+
+/* BOTÃO */
+
+
+.btn-denuncia {
+
+    display:inline-block;
+
+    background:
+
+    var(--warning-color);
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:6px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+
+.btn-denuncia:hover {
+
+    background:#c0392b;
+
+}
+
+
+
+/* RODAPÉ */
+
+
+footer {
+
+    background:
+
+    var(--primary-color);
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+/* RESPONSIVO */
+
+@media(max-width:600px){
+
+    header h1 {
+
+        font-size:1.8rem;
+
+    }
+
+
+    nav a {
+
+        display:block;
+
+        margin:10px;
+
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+Projeto Conexão Segura
+</h1>
+
+
+<p>
+Cidadania Digital e Respeito no Ambiente Escolar
+</p>
+
+
+<p>
+Programa de prevenção ao bullying e cyberbullying
+para uma comunidade escolar de 1.500 estudantes.
+</p>
+
+
+</header>
+
+
+
+<nav>
+
+<a href="#inicio">Início</a>
+
+<a href="#causas">Causas</a>
+
+<a href="#impactos">Impactos</a>
+
+<a href="#solucoes">Soluções</a>
+
+<a href="#participacao">Participação</a>
+
+<a href="#ajuda">Ajuda</a>
+
+
+</nav>
+
+
+
+<main class="container">
+
+
+<section id="inicio">
+
+
+<h2>
+O que são Bullying e Cyberbullying?
+</h2>
+
+
+<p>
+
+<strong>Bullying</strong> é uma prática de agressão
+intencional e repetitiva contra uma pessoa,
+causando sofrimento físico ou emocional.
+
+</p>
+
+
+<p>
+
+<strong>Cyberbullying</strong> acontece quando essas
+agressões são realizadas através da internet,
+redes sociais, aplicativos de mensagens ou jogos
+online.
+
+</p>
+
+
+<p>
+
+No ambiente digital, uma mensagem ofensiva pode
+alcançar centenas de pessoas rapidamente.
+Por isso, a educação digital é essencial.
+
+</p>
+
+
+</section>
+
+<footer>
+    <p>
+        © 2026 — Projeto Conexão Segura
+    </p>
+
+```
+<p>
+    Educação Digital • Respeito • Empatia • Segurança Online
+</p>
+
+<p>
+    Desenvolvido por <strong>Mario Lucas</strong>
+    em parceria com o <strong>ChatGPT</strong>.
+</p>
+
+<p>
+    Colégio com 1.500 estudantes comprometido com
+    uma cultura de paz digital.
+</p>
+```
+
+</footer>
